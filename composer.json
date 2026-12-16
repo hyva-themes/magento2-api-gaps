@@ -1,0 +1,34 @@
+{
+    "name": "hyva-themes/magento2-order-api",
+    "description": "Installs the Hyvä packages that let an order created through Magento's order API hold what a checkout order holds: real bundles, custom options and the stock side of a placed order.",
+    "type": "metapackage",
+    "license": [
+        "OSL-3.0",
+        "AFL-3.0"
+    ],
+    "keywords": [
+        "magento2",
+        "bundle",
+        "custom-options",
+        "inventory",
+        "rest-api",
+        "orders"
+    ],
+    "authors": [
+        {
+            "name": "Hyvä Themes B.V.",
+            "homepage": "https://hyva.io"
+        }
+    ],
+    "require": {
+        "hyva-themes/magento2-order-api-bundles": "^0.1.1",
+        "hyva-themes/magento2-order-api-custom-options": "^0.1.0",
+        "hyva-themes/magento2-inventory-order-reservation": "^0.1.1",
+        "hyva-themes/magento2-inventory-order-reservation-msi": "^0.1.2"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.1.x-dev"
+        }
+    }
+}
