@@ -4,7 +4,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
 ---
 
-## Unreleased
+## 0.1.0 (2026-12-18)
 
 ### Added
 * The package `hyva-themes/magento2-api-gaps`: one install command for five packages, on any store with or without Magento Inventory:
