@@ -1,6 +1,6 @@
 {
     "name": "hyva-themes/magento2-api-gaps",
-    "description": "Installs the Hyvä packages that let an order created through Magento's order API hold what a checkout order holds: real bundles, configurables as two rows, custom options and the stock side of a placed order.",
+    "description": "Installs the Hyvä packages that let an order created through Magento's order API hold what a checkout order holds: real bundles, configurables as two rows, custom options and the stock side of a placed order. Installs on any store, with or without Magento Inventory.",
     "type": "metapackage",
     "license": [
         "OSL-3.0",
@@ -26,7 +26,7 @@
         "hyva-themes/magento2-order-api-configurables": "^0.1.0",
         "hyva-themes/magento2-order-api-custom-options": "^0.1.0",
         "hyva-themes/magento2-inventory-order-reservation": "^0.1.1",
-        "hyva-themes/magento2-inventory-order-reservation-msi": "^0.1.2"
+        "hyva-themes/magento2-inventory-order-reservation-msi": "^0.2.0"
     },
     "extra": {
         "branch-alias": {
