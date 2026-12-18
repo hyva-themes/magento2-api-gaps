@@ -28,7 +28,7 @@ When the checkout places an order, Magento does more than save it. Through the o
 ## Installation
 
 ```bash
-composer require hyva-themes/magento2-order-api
+composer require hyva-themes/magento2-api-gaps
 bin/magento setup:upgrade
 ```
 

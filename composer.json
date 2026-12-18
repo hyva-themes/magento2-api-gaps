@@ -1,5 +1,5 @@
 {
-    "name": "hyva-themes/magento2-order-api",
+    "name": "hyva-themes/magento2-api-gaps",
     "description": "Installs the Hyvä packages that let an order created through Magento's order API hold what a checkout order holds: real bundles, configurables as two rows, custom options and the stock side of a placed order.",
     "type": "metapackage",
     "license": [
